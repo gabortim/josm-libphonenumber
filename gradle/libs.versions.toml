@@ -1,6 +1,6 @@
 [versions]
-libphonenumber = "9.0.44"
-geocoder = "3.44"
+libphonenumber = "9.0.45"
+geocoder = "3.45"
 josmCompile = "19439"
 minJosm = "17428"
 josmGradlePlugin = "0.8.2"
